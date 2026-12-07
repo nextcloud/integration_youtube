@@ -12,6 +12,14 @@ Set an API key in the Administration settings -> Connected Accounts -> YouTube I
 
 Note: The search and smart picker functionality is disabled by default. Users can opt-in to enable them from their respective settings.
 
+### Audit log
+
+When the **admin_audit** app is enabled, the app writes these actions to the audit log. On Nextcloud 36 and later, the operation is in the `data.operation` field of the entry.
+
+| Operation | Written when |
+|---|---|
+| `integration_youtube.admin_config.updated` | An admin changed the API key in the "Connected accounts" admin section. Only the name of the setting, `token`, is written, never the key. |
+
 ## Screenshots
 
 Smart Picker
