@@ -88,11 +88,11 @@ export default {
 
 		onSensitiveInput() {
 			this.debounce(() => {
-				this.saveOptions(true)
+				this.saveOptions()
 			})
 		},
 
-		async saveOptions(confirm = false) {
+		async saveOptions() {
 			this.loading = true
 			let url
 
@@ -105,12 +105,8 @@ export default {
 			}
 
 			try {
-				if (confirm) {
-					await confirmPassword()
-					url = generateUrl('/apps/integration_youtube/admin-config-password-confirm')
-				} else {
-					url = generateUrl('/apps/integration_youtube/admin-config')
-				}
+				await confirmPassword()
+				url = generateUrl('/apps/integration_youtube/admin-config-password-confirm')
 
 				const r = await axios.put(url, { values })
 				if (r.status >= 400) {

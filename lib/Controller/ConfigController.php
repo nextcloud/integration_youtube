@@ -40,25 +40,6 @@ class ConfigController extends Controller {
 	}
 
 	/**
-	 * @param array $values
-	 * @return DataResponse
-	 */
-	public function setAdminConfig(array $values): DataResponse {
-		try {
-			foreach ($values as $key => $value) {
-				if (in_array($key, self::SENSITIVE_KEYS, true) || in_array($key, self::PASSWORD_CONFIRMATION_KEYS, true)) {
-					continue;
-				}
-				$this->appConfig->setAppValueString($key, $value, lazy: true);
-			}
-			return new DataResponse([]);
-		} catch (Exception $e) {
-			$this->logger->error('Could not save the admin config', ['exception' => $e]);
-			return new DataResponse(['error' => $e->getMessage()], Http::STATUS_INTERNAL_SERVER_ERROR);
-		}
-	}
-
-	/**
 	 * @param array<string, string> $values
 	 * @return DataResponse
 	 */
