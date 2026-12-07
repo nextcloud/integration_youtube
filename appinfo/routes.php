@@ -7,8 +7,6 @@
 
 return [
 	'routes' => [
-		/** @see \OCA\IntegrationYoutube\Controller\ConfigController::setAdminConfig */
-		['name' => 'config#setAdminConfig', 'url' => '/admin-config', 'verb' => 'PUT'],
 		/** @see \OCA\IntegrationYoutube\Controller\ConfigController::setAdminConfigWithPasswordConfirm */
 		['name' => 'config#setAdminConfigWithPasswordConfirm', 'url' => '/admin-config-password-confirm', 'verb' => 'PUT'],
 		/** @see \OCA\IntegrationYoutube\Controller\ConfigController::setUserConfig */

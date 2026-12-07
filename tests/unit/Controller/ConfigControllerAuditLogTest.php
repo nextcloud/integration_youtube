@@ -136,8 +136,6 @@ class ConfigControllerAuditLogTest extends TestCase {
 	}
 
 	public function testOtherEndpointsWriteNoEntry(): void {
-		// the admin page sends the key only to the endpoint with password confirmation
-		$this->createController()->setAdminConfig(['token' => self::API_KEY]);
 		$this->createController()->setAdminConfigWithPasswordConfirm(['search_enabled' => '1']);
 		// PersonalSettings.vue saveOptions()
 		$this->createController()->setUserConfig(['search_enabled' => '1']);
