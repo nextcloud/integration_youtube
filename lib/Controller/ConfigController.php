@@ -8,6 +8,8 @@
 namespace OCA\IntegrationYoutube\Controller;
 
 use Exception;
+use OCA\IntegrationYoutube\AuditLog\AuditLogger;
+use OCA\IntegrationYoutube\AuditLog\Operation;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
@@ -31,6 +33,7 @@ class ConfigController extends Controller {
 		protected IL10N $l,
 		protected LoggerInterface $logger,
 		protected ICrypto $crypto,
+		protected AuditLogger $auditLogger,
 		protected ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -72,6 +75,7 @@ class ConfigController extends Controller {
 					continue;
 				}
 
+				$changed = $this->getDecryptedValue($key) !== $value;
 				try {
 					if ($value !== '') {
 						$value = $this->crypto->encrypt($value);
@@ -83,11 +87,32 @@ class ConfigController extends Controller {
 					$this->logger->error('Could not encrypt the YouTube API key', ['exception' => $e]);
 					return new DataResponse(['error' => $this->l->t('Could not encrypt the YouTube API key')], Http::STATUS_INTERNAL_SERVER_ERROR);
 				}
+				if ($changed) {
+					$this->auditLogger->log(Operation::AdminConfigUpdated, 'YouTube admin setting %s was changed', [
+						'config_key' => $key,
+					]);
+				}
 			}
 			return new DataResponse([]);
 		} catch (Exception $e) {
 			$this->logger->error('Could not save the admin config', ['exception' => $e]);
 			return new DataResponse(['error' => $e->getMessage()], Http::STATUS_INTERNAL_SERVER_ERROR);
+		}
+	}
+
+	/**
+	 * A sensitive value is stored encrypted with a random IV, so it is compared by its decrypted value. A stored
+	 * value that cannot be decrypted counts as empty, so that a new one can still be saved.
+	 */
+	private function getDecryptedValue(string $key): string {
+		$value = $this->appConfig->getAppValueString($key, lazy: true);
+		if ($value === '') {
+			return '';
+		}
+		try {
+			return $this->crypto->decrypt($value);
+		} catch (Exception) {
+			return '';
 		}
 	}
 
