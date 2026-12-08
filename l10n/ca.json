@@ -1,8 +1,31 @@
 { "translations": {
+    "Could not encrypt the YouTube API key" : "No s'ha pogut xifrar la clau de l'API de YouTube",
+    "Could not save the user config" : "No s'ha pogut desar la configuració de l'usuari",
+    "YouTube Link" : "Enllaç de YouTube",
+    "YouTube Channels" : "Canals de YouTube",
+    "YouTube Playlists" : "Llistes de reproducció de YouTube",
+    "YouTube Videos" : "Vídeos de YouTube",
+    "YouTube API error" : "Error de l'API de YouTube",
     "No description" : "Sense descripció",
+    "YouTube API Key not set" : "No s'ha definit la clau de l'API de YouTube",
+    "Could not decrypt the YouTube API key" : "No s'ha pogut desxifrar la clau de l'API de YouTube",
     "Bad HTTP method" : "Mètode HTTP incorrecte",
     "Bad credentials" : "Credencials dolentes",
     "Connected accounts" : "Comptes connectats",
-    "Visit" : "Visitar"
+    "YouTube Integration" : "Integració de YouTube",
+    "YouTube Integration providing inline video player for link previews" : "Integració de YouTube que proporciona un reproductor de vídeo integrat per a les previsualitzacions d'enllaços",
+    "YouTube integration providing an inline video player for link previews, a smart picker and search provider for searching YouTube videos, channels, and playlists.\n\nConfiguration:\n\nSet an API key in the Administration settings -> Connected Accounts -> YouTube Integration section to allow the search and smart picker\n\nNote: The search and smart picker functionality is disabled by default. Users can opt-in to enable them from their respective settings." : "Integració de YouTube que proporciona un reproductor de vídeo integrat per a les previsualitzacions d'enllaços, un selector intel·ligent i un proveïdor de cerca per a cercar vídeos, canals i llistes de reproducció de YouTube.\n\nConfiguració:\n\nDefiniu una clau de l'API a Paràmetres d'administració -> Comptes connectats -> secció Integració de YouTube per a permetre la cerca i el selector intel·ligent\n\nNota: la cerca i el selector intel·ligent estan inhabilitats per defecte. Els usuaris poden habilitar-los des dels seus paràmetres.",
+    "YouTube admin options saved" : "S'han desat les opcions d'administració de YouTube",
+    "Failed to save YouTube admin options" : "No s'han pogut desar les opcions d'administració de YouTube",
+    "Enter a YouTube Data API Key below to use the smart picker and the search." : "Introduïu a continuació una clau de la YouTube Data API per a utilitzar el selector intel·ligent i la cerca.",
+    "Visit" : "Visitar",
+    "Search and enable \"YouTube Data API v3\"" : "Cerqueu i habiliteu «YouTube Data API v3»",
+    "Create credentials for Public Data usage" : "Creeu credencials per a l'ús de dades públiques (Public Data)",
+    "YouTube API Key" : "Clau de l'API de YouTube",
+    "YouTube user options saved" : "S'han desat les opcions d'usuari de YouTube",
+    "Failed to save YouTube user options" : "No s'han pogut desar les opcions d'usuari de YouTube",
+    "Enable searching for YouTube videos/channels/playlists" : "Habilita la cerca de vídeos/canals/llistes de reproducció de YouTube",
+    "Warning, everything you type in the search bar will be sent to YouTube." : "Avís: tot el que escriviu a la barra de cerca s'enviarà a YouTube.",
+    "No video reference found" : "No s'ha trobat cap referència de vídeo"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }
