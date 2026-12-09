@@ -10,10 +10,16 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## 0.8.0 - 2026-12-09
+
 ### Added
 
 - Added support for Nextcloud 36
 - Write changes of the API key to the admin audit log
+
+### Changed
+
+- Update dependencies & translations
 
 ### Removed
 
