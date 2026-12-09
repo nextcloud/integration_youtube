@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ### Removed
 
-- Nextcloud 32 and PHP 8.1 support
+- Nextcloud 32 and 33 support
 - The unused `admin-config` endpoint, which let an admin store any value other than the API key without a password confirmation
 
 ### Fixed
