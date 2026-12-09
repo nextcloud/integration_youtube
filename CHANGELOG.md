@@ -10,14 +10,20 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## 0.8.0 - 2026-12-09
+
 ### Added
 
 - Added support for Nextcloud 36
 - Write changes of the API key to the admin audit log
 
+### Changed
+
+- Update dependencies & translations
+
 ### Removed
 
-- Nextcloud 32 and PHP 8.1 support
+- Nextcloud 32 and 33 support
 - The unused `admin-config` endpoint, which let an admin store any value other than the API key without a password confirmation
 
 ### Fixed

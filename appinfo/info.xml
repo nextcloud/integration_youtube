@@ -15,7 +15,7 @@ Set an API key in the Administration settings -> Connected Accounts -> YouTube I
 
 Note: The search and smart picker functionality is disabled by default. Users can opt-in to enable them from their respective settings.
 ]]></description>
-	<version>0.7.2</version>
+	<version>0.8.0</version>
 	<licence>agpl</licence>
 	<author>Julius Härtl</author>
 	<namespace>IntegrationYoutube</namespace>
@@ -27,7 +27,7 @@ Note: The search and smart picker functionality is disabled by default. Users ca
 	<screenshot>https://raw.githubusercontent.com/nextcloud/integration_youtube/main/img/screenshot3.png</screenshot>
 	<dependencies>
 		<php min-version="8.2"/>
-		<nextcloud min-version="33" max-version="36"/>
+		<nextcloud min-version="34" max-version="36"/>
 	</dependencies>
 	<settings>
 		<admin>OCA\IntegrationYoutube\Settings\Admin</admin>
