@@ -1,4 +1,6 @@
 { "translations": {
+    "Could not encrypt the YouTube API key" : "تعذّر تشفير مفتاح YouTube API",
+    "Could not save the user config" : "تعذّر حفظ إعدادات المستخدم",
     "YouTube Link" : "رابط YouTube",
     "YouTube Channels" : "قنوات YouTube",
     "YouTube Playlists" : "قوائم تشغيل YouTube",
@@ -6,14 +8,24 @@
     "YouTube API error" : "خطأ في YouTube API",
     "No description" : "بدون وصف",
     "YouTube API Key not set" : "لم يتم تعيين مفتاح YouTube API",
+    "Could not decrypt the YouTube API key" : "تعذّر فك تشفير مفتاح YouTube API",
     "Bad HTTP method" : "وظيفة HTTP  غير صحيحة",
     "Bad credentials" : "بيانات تسجيل الدخول غير صحيحة",
     "Connected accounts" : "حسابات مترابطة",
     "YouTube Integration" : "تكامل YouTube",
+    "YouTube Integration providing inline video player for link previews" : "تكامل YouTube يوفّر مشغّل فيديو مضمّنًا لمعاينات الروابط",
+    "YouTube integration providing an inline video player for link previews, a smart picker and search provider for searching YouTube videos, channels, and playlists.\n\nConfiguration:\n\nSet an API key in the Administration settings -> Connected Accounts -> YouTube Integration section to allow the search and smart picker\n\nNote: The search and smart picker functionality is disabled by default. Users can opt-in to enable them from their respective settings." : "تكامل YouTube يوفّر مشغّل فيديو مضمّنًا لمعاينات الروابط، ومنتقيًا ذكيًا (Smart Picker) ومزوّد بحث للبحث عن فيديوهات YouTube وقنواته وقوائم التشغيل.\n\nالتهيئة:\n\nعيّن مفتاح API في إعدادات الإدارة -> الحسابات المترابطة -> قسم تكامل YouTube لتفعيل البحث والمنتقي الذكي\n\nملاحظة: وظائف البحث والمنتقي الذكي معطّلة افتراضيًا. يمكن للمستخدمين تفعيلها من إعداداتهم الخاصة.",
     "YouTube admin options saved" : "تم حفظ خيارات مسؤول YouTube",
+    "Failed to save YouTube admin options" : "فشل حفظ خيارات المسؤول الخاصة بـ YouTube",
+    "Enter a YouTube Data API Key below to use the smart picker and the search." : "أدخل مفتاح YouTube Data API أدناه لاستخدام المنتقي الذكي والبحث.",
     "Visit" : "زيارة",
+    "Search and enable \"YouTube Data API v3\"" : "ابحث عن \"YouTube Data API v3\" وفعّله",
+    "Create credentials for Public Data usage" : "أنشئ بيانات اعتماد لاستخدام البيانات العامة",
     "YouTube API Key" : "مفتاح YouTube API",
     "YouTube user options saved" : "تم حفظ خيارات مستخدم YouTube",
+    "Failed to save YouTube user options" : "فشل حفظ خيارات المستخدم الخاصة بـ YouTube",
+    "Enable searching for YouTube videos/channels/playlists" : "تفعيل البحث عن فيديوهات/قنوات/قوائم تشغيل YouTube",
+    "Warning, everything you type in the search bar will be sent to YouTube." : "تحذير، كل ما تكتبه في شريط البحث سيتم إرساله إلى YouTube.",
     "No video reference found" : "لم يتم العثور على مرجع فيديو"
 },"pluralForm" :"nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;"
 }
