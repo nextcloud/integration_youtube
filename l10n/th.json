@@ -1,5 +1,31 @@
 { "translations": {
+    "Could not encrypt the YouTube API key" : "ไม่สามารถเข้ารหัสคีย์ API ของ YouTube ได้",
+    "Could not save the user config" : "ไม่สามารถบันทึกการกำหนดค่าผู้ใช้ได้",
+    "YouTube Link" : "ลิงก์ YouTube",
+    "YouTube Channels" : "ช่อง YouTube",
+    "YouTube Playlists" : "เพลย์ลิสต์ YouTube",
+    "YouTube Videos" : "วิดีโอ YouTube",
+    "YouTube API error" : "ข้อผิดพลาดของ YouTube API",
     "No description" : "ไม่มีคำอธิบาย",
-    "Visit" : "เข้าชม"
+    "YouTube API Key not set" : "ยังไม่ได้กำหนดคีย์ API ของ YouTube",
+    "Could not decrypt the YouTube API key" : "ไม่สามารถถอดรหัสคีย์ API ของ YouTube ได้",
+    "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Connected accounts" : "บัญชีที่เชื่อมต่อ",
+    "YouTube Integration" : "การผสานรวม YouTube",
+    "YouTube Integration providing inline video player for link previews" : "การผสานรวม YouTube ที่มีเครื่องเล่นวิดีโอในบรรทัดสำหรับตัวอย่างลิงก์",
+    "YouTube integration providing an inline video player for link previews, a smart picker and search provider for searching YouTube videos, channels, and playlists.\n\nConfiguration:\n\nSet an API key in the Administration settings -> Connected Accounts -> YouTube Integration section to allow the search and smart picker\n\nNote: The search and smart picker functionality is disabled by default. Users can opt-in to enable them from their respective settings." : "การผสานรวม YouTube ที่มีเครื่องเล่นวิดีโอในบรรทัดสำหรับตัวอย่างลิงก์ พร้อม Smart Picker และผู้ให้บริการค้นหาสำหรับค้นหาวิดีโอ ช่อง และเพลย์ลิสต์ของ YouTube\n\nการกำหนดค่า:\n\nกำหนดคีย์ API ในส่วน การตั้งค่าการดูแลระบบ -> บัญชีที่เชื่อมต่อ -> การผสานรวม YouTube เพื่อให้ใช้การค้นหาและ Smart Picker ได้\n\nหมายเหตุ: ฟังก์ชันการค้นหาและ Smart Picker ถูกปิดใช้โดยค่าเริ่มต้น ผู้ใช้สามารถเลือกเปิดใช้ได้จากการตั้งค่าของตน",
+    "YouTube admin options saved" : "บันทึกตัวเลือกผู้ดูแลระบบของ YouTube แล้ว",
+    "Failed to save YouTube admin options" : "บันทึกตัวเลือกผู้ดูแลระบบของ YouTube ไม่สำเร็จ",
+    "Enter a YouTube Data API Key below to use the smart picker and the search." : "ป้อนคีย์ YouTube Data API ด้านล่างเพื่อใช้ Smart Picker และการค้นหา",
+    "Visit" : "ไปที่",
+    "Search and enable \"YouTube Data API v3\"" : "ค้นหาและเปิดใช้ \"YouTube Data API v3\"",
+    "Create credentials for Public Data usage" : "สร้างข้อมูลรับรองสำหรับการใช้ข้อมูลสาธารณะ",
+    "YouTube API Key" : "คีย์ API ของ YouTube",
+    "YouTube user options saved" : "บันทึกตัวเลือกผู้ใช้ของ YouTube แล้ว",
+    "Failed to save YouTube user options" : "บันทึกตัวเลือกผู้ใช้ของ YouTube ไม่สำเร็จ",
+    "Enable searching for YouTube videos/channels/playlists" : "เปิดใช้การค้นหาวิดีโอ ช่อง และเพลย์ลิสต์ของ YouTube",
+    "Warning, everything you type in the search bar will be sent to YouTube." : "คำเตือน ทุกอย่างที่คุณพิมพ์ในแถบค้นหาจะถูกส่งไปยัง YouTube",
+    "No video reference found" : "ไม่พบการอ้างอิงวิดีโอ"
 },"pluralForm" :"nplurals=1; plural=0;"
 }
