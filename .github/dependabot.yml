@@ -11,6 +11,10 @@ updates:
       time: "03:03"
       timezone: Europe/Paris
     open-pull-requests-limit: 5
+    ignore:
+      # Nextcloud ships guzzle 7, let Psalm check against the same major version
+      - dependency-name: "guzzlehttp/guzzle"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
